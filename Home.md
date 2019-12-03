@@ -1,1 +1,5 @@
-Welcome to the EducationalGame wiki!
+# Welcome to the EducationalGame!
+
+# visit our website 
+
+https://educationalgameksu.wixsite.com/educationalgame
